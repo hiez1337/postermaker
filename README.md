@@ -5,6 +5,9 @@
 
   <p><strong>Разбивка изображений на листы (A4, A3, Letter и другие) с линиями разреза, метками совмещения и нумерацией для склейки постеров.</strong></p>
 
+  <img src="docs/screenshots/workspace.png" width="100%" alt="Рабочая область PosterMaker в тёмной теме" />
+
+  <br />
   <br />
 
   [![Скачать](https://img.shields.io/badge/Скачать-Windows_x64_ZIP-1b4ed8?logo=windows11&logoColor=white)](https://github.com/hiez1337/postermaker/releases/latest)
@@ -32,6 +35,19 @@ PosterMaker делит одно изображение на отдельные �
 - На листы можно вывести линии разреза, метки совмещения (`cross`, `corner`, `circle`, `none`) и номера листов векторным штриховым шрифтом без зависимости от системных шрифтов.
 - Настройки сохраняются как пресеты или файлы проекта (`.json`) со ссылкой на исходное изображение.
 - Для пакетной работы и скриптов есть консольная утилита `postermaker-cli`.
+
+<details>
+<summary>Дополнительные скриншоты: светлая тема и командная палитра</summary>
+
+<br />
+
+Светлая тема интерфейса
+![Светлая тема PosterMaker](docs/screenshots/light.png)
+
+Командная палитра (`Ctrl+K`)
+![Командная палитра PosterMaker](docs/screenshots/palette.png)
+
+</details>
 
 ---
 

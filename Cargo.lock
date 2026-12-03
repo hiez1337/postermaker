@@ -2567,7 +2567,7 @@ dependencies = [
 
 [[package]]
 name = "poster-cli"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "clap",
  "poster-core",
@@ -2575,7 +2575,7 @@ dependencies = [
 
 [[package]]
 name = "poster-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "image",
  "png 0.17.16",
@@ -2587,7 +2587,7 @@ dependencies = [
 
 [[package]]
 name = "postermaker"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64 0.22.1",
  "poster-core",
