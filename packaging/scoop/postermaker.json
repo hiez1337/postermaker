@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/hiez1337/postermaker/releases/download/v0.1.0/postermaker-v0.1.0-windows-x64.zip",
-      "hash": "PENDING_RELEASE"
+      "hash": "622dca85ba835b9a7e55a99696ab5bc0cfc92b4b57a39cf31430bf73a3ab31db"
     }
   },
   "bin": [
