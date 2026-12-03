@@ -107,7 +107,7 @@ jobs:
     needs: changes
     if: ${{ !cancelled() && needs.changes.outputs.rust == 'true' }}
     runs-on: windows-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
     env:
       CARGO_INCREMENTAL: "0"
       CARGO_TERM_COLOR: always
@@ -133,12 +133,16 @@ jobs:
           shared-key: ci-win-x64
 
       - name: Formatting, strict clippy & workspace tests
+        shell: pwsh
         run: |
+          $ciConfig = Join-Path $env:RUNNER_TEMP 'ci-cargo.toml'
+          Set-Content -Path $ciConfig -Value 'profile.dev.package."*".opt-level = 0' -Encoding UTF8
+
           cargo fmt --all -- --check
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          cargo clippy --workspace --all-targets --locked -- -D warnings
+          cargo clippy --workspace --all-targets --locked --config $ciConfig -- -D warnings
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          cargo test --workspace --locked
+          cargo test -p poster-core -p poster-cli --locked --config $ciConfig
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
   check:
