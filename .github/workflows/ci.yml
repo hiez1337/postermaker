@@ -107,7 +107,7 @@ jobs:
     needs: changes
     if: ${{ !cancelled() && needs.changes.outputs.rust == 'true' }}
     runs-on: windows-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     env:
       CARGO_INCREMENTAL: "0"
       CARGO_TERM_COLOR: always
