@@ -1,0 +1,30 @@
+{
+  "version": "0.1.0",
+  "description": "Desktop app and CLI for splitting large images into printable poster sheets (PDF/PNG) with cut lines and alignment marks",
+  "homepage": "https://github.com/hiez1337/postermaker",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/hiez1337/postermaker/releases/download/v0.1.0/postermaker-v0.1.0-windows-x64.zip",
+      "hash": "PENDING_RELEASE"
+    }
+  },
+  "bin": [
+    "postermaker.exe",
+    "postermaker-cli.exe"
+  ],
+  "shortcuts": [
+    [
+      "postermaker.exe",
+      "PosterMaker"
+    ]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/hiez1337/postermaker/releases/download/v$version/postermaker-v$version-windows-x64.zip"
+      }
+    }
+  }
+}

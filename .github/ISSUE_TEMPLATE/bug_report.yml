@@ -1,0 +1,59 @@
+name: Bug Report
+description: Сообщить об ошибке в PosterMaker (десктопное приложение или CLI)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за сообщение об ошибке! По вопросам уязвимостей используйте `SECURITY.md`, не публикуя детали в публичном issue.
+
+  - type: input
+    id: version
+    attributes:
+      label: Версия PosterMaker
+      description: Запустите `postermaker-cli.exe --version` или посмотрите версию архива/релиза.
+      placeholder: "например, 0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: os_version
+    attributes:
+      label: Версия ОС
+      description: Укажите версию Windows (например, Windows 11 24H2 или Windows 10 22H2).
+      placeholder: "например, Windows 11 24H2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Где возникла ошибка
+      options:
+        - Десктопное приложение (GUI)
+        - Консольная утилита (postermaker-cli)
+        - Экспорт PDF / PNG
+        - Ядро раскладки (poster-core)
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Что произошло и как воспроизвести
+      description: Опишите проблему, параметры постера (размер, формат бумаги, режим) и шаги воспроизведения.
+      placeholder: |
+        1. Открыть изображение ...
+        2. Задать размер 60x90 см, A4 ...
+        3. Нажать экспорт PDF -> ошибка: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое поведение
+      description: Что должно было произойти вместо ошибки?
+    validations:
+      required: true

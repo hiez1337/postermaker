@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Политика безопасности
+    url: https://github.com/hiez1337/postermaker/security/advisories/new
+    about: Сообщить об уязвимости приватно через GitHub Security Advisories.

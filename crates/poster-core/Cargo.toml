@@ -1,0 +1,18 @@
+[package]
+name = "poster-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Ядро PosterMaker: раскладка листов, разметка, рендер и экспорт"
+
+[features]
+default = ["serde"]
+serde = ["dep:serde", "dep:serde_json"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"], optional = true }
+serde_json = { version = "1", optional = true }
+image = { version = "0.25.6", default-features = false, features = ["jpeg", "png", "bmp", "webp", "tiff", "gif"] }
+png = "0.17"
+tiny-skia = "0.11"
+rayon = "1.10"
